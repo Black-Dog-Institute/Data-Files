@@ -1,0 +1,6 @@
+
+EPCR_ID  pri_survey_name_1  pri_survey_name_2  pri_survey_name_3  pri_survey_summ_1  pri_survey_summ_2  pri_survey_summ_3
+-------  -----------------  -----------------  -----------------  -----------------  -----------------  -----------------
+    101  Airway             Breathing          Circulation        Clear              Normal             Normal
+    202  Airway             Breathing                             Obstructed         Labored
+

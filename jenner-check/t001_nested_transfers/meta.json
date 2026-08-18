@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_nested_transfers",
+  "source_file": "SAS CODE_ Transfers.sas",
+  "source_blob_sha": "c4f36825077d66e8324975386b93818ef10eb699",
+  "source_commit": "52c19a0e5836ac3b6a03d6edb632b0d9a2ccaa1d",
+  "notes": "Byte-identical copy of the repo's transfer/nested-transfer/length-of-stay detection script. Runs unmodified: the script already ships its own 17-row synthetic DATALINES test fixture (testtrans, patient ids 1-3) written by the original author, so no substitution was needed. Exercises PROC SORT (ascending/descending BY), DATA step RETAIN/LAG/first.-processing, PROC FREQ, and PROC PRINT BY-group output."
+}

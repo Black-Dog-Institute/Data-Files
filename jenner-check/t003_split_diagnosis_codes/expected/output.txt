@@ -1,0 +1,8 @@
+
+ppn  diagnosis_codes_sec1  diagnosis_codes_sec2  diagnosis_codes_sec3  diagnosis_codes_sec4  diagnosis_codes_sec5
+---  --------------------  --------------------  --------------------  --------------------  --------------------
+  1  I21                   I50                   E11.9
+  2  F00                   F01
+  3  C41
+  4  K25                   M32                   J41                   E11.2
+

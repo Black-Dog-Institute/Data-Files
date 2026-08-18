@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-18T20:22:00Z",
+  "_captured_run_id": "r_920d4071147749bc9601858751660875",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote nsw_apdc (4 rows, 2 columns).",
+    "NOTE: Wrote apdc (4 rows, 52 columns).",
+    "NOTE: PROC PRINT completed: 4 observations printed, 6 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_transpose_survey",
+  "source_file": "SAS CODE_ Transpose Individual NSWA Display Seq.sas",
+  "source_blob_sha": "c60378b7dfd980cda6b0d70497b05b69a8782cea",
+  "source_commit": "52c19a0e5836ac3b6a03d6edb632b0d9a2ccaa1d",
+  "notes": "The original imports a pipe-delimited CSV export from an external NSW Ambulance eMR system not in this repo. Substituted a small inline long-format table with the same EPCR_ID/DISPLAY_SEQUENCE/PRIMARY_SURVEY_NAME/PRIMARY_SURVEY_SUMMARY shape (fabricated single-token survey values), so both PROC TRANSPOSE calls and the PROC SQL inner join that reassembles them wide run unmodified."
+}

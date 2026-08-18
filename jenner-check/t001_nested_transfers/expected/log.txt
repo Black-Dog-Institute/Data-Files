@@ -1,0 +1,54 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA testtrans
+
+NOTE: Processing inline DATALINES (17 lines)
+
+NOTE: Read 17 rows from DATALINES.
+NOTE: Wrote testtrans (17 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=testtrans
+
+NOTE: Read 17 rows from testtrans.
+NOTE: Wrote testtrans (17 rows, 4 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA testtrans_seq
+
+
+NOTE: Read 17 rows from testtrans.
+NOTE: Wrote testtrans_seq (17 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: PROC SORT data=testtrans_seq
+
+NOTE: Read 17 rows from testtrans_seq.
+NOTE: Wrote testtrans_seq (17 rows, 9 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA length
+
+
+NOTE: Read 17 rows from testtrans_seq.
+NOTE: Wrote length (17 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=length
+
+NOTE: Read 17 rows from length.
+NOTE: Wrote length (17 rows, 10 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA los
+
+
+NOTE: Read 17 rows from length.
+NOTE: Wrote los (17 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=los
+
+NOTE: PROC PRINT completed: 17 observations printed, 12 variables

@@ -1,0 +1,67 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: apdc
+Observations:  5
+Variables:     4
+
+Variables (in creation order):
+
+  #  Variable            Type    Len  Format     Label
+---  ------------------  ----  -----  ---------  -----
+  1  lifespan_ppn         Num      8             
+  2  age_recode           Num      8             
+  3  episode_start_date   Num      8  DDMMYY10.  
+  4  episode_end_date     Num      8  DDMMYY10.  
+
+-------------------------------------------------------------------------------
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: cod_urf
+Observations:  4
+Variables:     3
+
+Variables (in creation order):
+
+  #  Variable      Type    Len  Format     Label
+---  ------------  ----  -----  ---------  -----
+  1  lifespan_ppn   Num      8             
+  2  age_recode     Num      8             
+  3  death_date     Num      8  DDMMYY10.  
+
+-------------------------------------------------------------------------------
+
+
+  Obs  lifespan_ppn  episode_start_date  episode_end_date
+-----  ------------  ------------------  ----------------
+    1             1          01/03/2010        05/03/2010
+    2             2          12/06/2011        20/06/2011
+    3             3          03/01/2012        04/01/2012
+    4             4          22/11/2012        30/11/2012
+    5             5          15/07/2013        18/07/2013
+
+  Obs  lifespan_ppn  death_date
+-----  ------------  ----------
+    1             2  25/06/2011
+    2             4  05/12/2012
+    3          6043  01/12/2013
+    4          6043  03/12/2013
+
+                                                   The FREQ Procedure
+
+Table of lsapdc by lscodurf
+
+Frequency
+
+lsapdc |         0 |         1 |      Total
+-------+-----------+-----------+-----------
+0      |         0 |         1 |          1
+-------+-----------+-----------+-----------
+1      |         5 |         0 |          5
+-------+-----------+-----------+-----------
+Total  |         5 |         1 |          6
+

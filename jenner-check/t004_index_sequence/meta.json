@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_index_sequence",
+  "source_file": "SAS CODE_ Create sequence variables.sas",
+  "source_blob_sha": "0a51c14d6d966d33551c33d076f0cd3450bd0933",
+  "source_commit": "52c19a0e5836ac3b6a03d6edb632b0d9a2ccaa1d",
+  "notes": "Uses the second (index-sequence) half of the repo script, which the file's own comments already describe as a worked SBP>=140 example. Substituted a small synthetic `visits` table (id/visit/sbp) for the pre-existing dataset the original assumes is already in the library, so the fileseq/morbseq/indexseq RETAIN + negative-pre-index logic runs unmodified. Added a closing PROC PRINT (not in the original)."
+}

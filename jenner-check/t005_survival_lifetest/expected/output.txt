@@ -1,0 +1,38 @@
+The LIFETEST Procedure
+
+
+                             Product-Limit Survival Estimates                              
+
+survtime            Survival   Failure  Survival Standard Error  Number Failed  Number Left
+--------  --------  --------  --------  -----------------------  -------------  -----------
+  0.0000              1.0000    0.0000                   0.0000              0            5
+ 11.0000              0.8000    0.2000                   0.1789              1            4
+111.0000              0.6000    0.4000                   0.2191              2            3
+365.0000  *                                                                  2            2
+365.0000  *                                                                  2            1
+365.0000  *                                                                  2            0
+
+  NOTE: The marked survival times are censored observations.
+
+                        Quartile Estimates                        
+
+                                          95% Confidence Interval
+    Percent  Point Estimate  Transform         [Lower       Upper)
+-----------  --------------  -----------  -----------  -----------
+         75               .  LOGLOG            11.000            .
+         50               .  LOGLOG            11.000            .
+         25         111.000  LOGLOG            11.000            .
+
+    Mean  Standard Error
+--------  --------------
+  91.000          25.298
+
+  NOTE: The mean survival time and its standard error were underestimated because the largest observation was censored
+  and the estimation was restricted to the largest event time.                                                        
+
+Summary of the Number of Censored and Uncensored Values
+
+   Total    Failed  Censored  Percent Censored
+--------  --------  --------  ----------------
+       5         2         3             60.00
+

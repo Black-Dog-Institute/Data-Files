@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_setup_clean_merge",
+  "source_file": "SAS CODE_ Set up, basic clean, basic merge.sas",
+  "source_blob_sha": "5e7a039ba023849071191f8d75098ca56f0e102c",
+  "source_commit": "52c19a0e5836ac3b6a03d6edb632b0d9a2ccaa1d",
+  "notes": "The original points LIBNAME mydata at a local CHeReL-linkage extract not in this repo. Substituted small synthetic apdc/cod_urf tables with the same key structure (lifespan_ppn, age_recode, episode dates/death_date), so the rename, PROC CONTENTS, duplicate-death detection, IF-THEN-DELETE cleaning, PROC SORT + MERGE, and PROC FREQ cross-tab all run unmodified. Mock dates are read via an INFORMAT statement rather than inline INPUT informats."
+}

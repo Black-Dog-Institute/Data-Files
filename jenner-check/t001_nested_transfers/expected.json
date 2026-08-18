@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-18T20:16:00Z",
+  "_captured_run_id": "r_b8ff8e979744407e928152625a122784",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Processing inline DATALINES (17 lines)",
+    "NOTE: Wrote testtrans (17 rows, 4 columns).",
+    "NOTE: Wrote testtrans_seq (17 rows, 9 columns).",
+    "NOTE: Wrote los (17 rows, 12 columns).",
+    "NOTE: PROC PRINT completed: 17 observations printed, 12 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

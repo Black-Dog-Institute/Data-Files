@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_survival_lifetest",
+  "source_file": "SAS CODE_ Survival Analysis.sas",
+  "source_blob_sha": "4a91039478d3394fb12904ad2c17eb12b2f8d337",
+  "source_commit": "52c19a0e5836ac3b6a03d6edb632b0d9a2ccaa1d",
+  "notes": "Uses the status/survtime construction DATA step (documented in the script's own numbered comments as steps 6-7) and the Kaplan-Meier PROC LIFETEST call, with a small synthetic 5-subject cohort (3 censored, 2 events) in place of the pre-existing `merged` dataset the original assumes. TIMELIST= and PLOTS=S(NOCENSOR) were dropped (the latter routes the table to an ODS graphic instead of the printed listing this bundle demonstrates); dates are read via an INFORMAT statement rather than inline INPUT informats."
+}

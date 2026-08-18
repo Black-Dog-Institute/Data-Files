@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_split_diagnosis_codes",
+  "source_file": "SAS CODE_ Text to columns using delimiter.sas",
+  "source_blob_sha": "2cf2794259df91da5eb546f6486b8879e513bc01",
+  "source_commit": "52c19a0e5836ac3b6a03d6edb632b0d9a2ccaa1d",
+  "notes": "The original reads NSW_APDC.NSW_APDC, an external linked-data library not in this repo. Substituted a small WORK table with the same single pipe-delimited diagnosis_codes_sec field (fabricated ICD codes), so the DO UNTIL/SCAN() array-splitting logic runs unmodified. Added a closing PROC PRINT (not in the original) to surface the split columns."
+}
